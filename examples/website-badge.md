@@ -59,3 +59,61 @@ Copy-paste HTML to display the #FirstMover badge on your website.
 ```
 
 Note: Certified badge URLs are provided upon certification approval. Replace `YOUR_CERTIFIED_BADGE_URL_HERE` with your delivered asset URL.
+
+## Responsible AI Badge -- Coming Soon
+
+```html
+<!-- Coming Soon: Responsible AI standalone badge -->
+<a href="https://github.com/dstolts/FirstMover" target="_blank" rel="noopener">
+  <img
+    src="YOUR_RESPONSIBLE_AI_BADGE_URL_HERE"
+    alt="#FirstMover + Responsible AI"
+    width="200"
+    height="200"
+  />
+</a>
+```
+
+## Certified + Responsible AI Badge -- Coming Soon
+
+```html
+<!-- Coming Soon: Combined Certified + Responsible AI badge -->
+<a href="https://github.com/dstolts/FirstMover" target="_blank" rel="noopener">
+  <img
+    src="YOUR_CERTIFIED_RESPONSIBLE_BADGE_URL_HERE"
+    alt="#FirstMover Certified + Responsible AI -- Verified AI pioneer"
+    width="200"
+    height="200"
+  />
+</a>
+```
+
+## Enterprise Ready Badge -- Coming Soon
+
+```html
+<!-- Coming Soon: Enterprise Ready standalone badge -->
+<a href="https://github.com/dstolts/FirstMover" target="_blank" rel="noopener">
+  <img
+    src="YOUR_ENTERPRISE_READY_BADGE_URL_HERE"
+    alt="#FirstMover + Enterprise Ready"
+    width="200"
+    height="200"
+  />
+</a>
+```
+
+## Full Stack Badge (All Attributes) -- Coming Soon
+
+```html
+<!-- Coming Soon: Full Stack badge (Certified + Responsible AI + Enterprise Ready) -->
+<a href="https://github.com/dstolts/FirstMover" target="_blank" rel="noopener">
+  <img
+    src="YOUR_FULL_STACK_BADGE_URL_HERE"
+    alt="#FirstMover Certified + Responsible AI + Enterprise Ready"
+    width="200"
+    height="200"
+  />
+</a>
+```
+
+Attribute badge URLs will be provided when the assets are available. Open + attributes requires the standard attribution line. Certified + attributes does not.

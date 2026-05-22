@@ -4,3 +4,17 @@ assets/certified/firstmover-certified-seal-*.png
 assets/certified/firstmover-certified-minimal-*.png
 assets/certified/firstmover-certified-dark-*.png
 assets/certified/firstmover-certified-lockup-*.png
+
+# Conversation logs (may contain sensitive prompts)
+.logs/
+
+# Session state (ephemeral, per-machine)
+.claude/session-state/
+
+# Personal config (credentials, local settings -- never committed)
+.claude/workspace.json
+.claude/jitneuro.json
+.claude/settings.local.json
+
+# NOTE: .jitneuro/ is COMMITTED (team-shared knowledge)
+# Do NOT add .jitneuro/ to .gitignore
