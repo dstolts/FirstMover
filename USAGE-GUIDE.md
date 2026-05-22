@@ -11,6 +11,8 @@ How to display the #FirstMover badge correctly.
 | Navy | #1a2744 | 26, 39, 68 | Primary background, seal fill, text |
 | Gold | #c8a960 | 200, 169, 96 | Flag, mound, accents, certified ring |
 | White | #ffffff | 255, 255, 255 | Borders, text on dark backgrounds |
+| Green | TBD | TBD | Responsible AI accent (Coming Soon) |
+| Blue | TBD | TBD | Enterprise Ready accent (Coming Soon) |
 
 ---
 
@@ -33,6 +35,49 @@ How to display the #FirstMover badge correctly.
 | Minimal Flag | `firstmover-certified-minimal-512.png` | 512x512 | Favicon, small display contexts |
 | Dark Background | `firstmover-certified-dark-1080.png` | 1080x1080 | Dark-themed contexts |
 | Horizontal Lockup | `firstmover-certified-lockup-1200x400.png` | 1200x400 | Email signatures, inline display |
+
+### Responsible AI Badge -- Coming Soon
+
+| Variant | File | Size | Status |
+|---------|------|------|--------|
+| Responsible AI Seal | `firstmover-responsible-seal-1080.png` | 1080x1080 | Coming Soon |
+| Responsible AI Minimal | `firstmover-responsible-minimal-512.png` | 512x512 | Coming Soon |
+| Responsible AI Dark | `firstmover-responsible-dark-1080.png` | 1080x1080 | Coming Soon |
+| Responsible AI Lockup | `firstmover-responsible-lockup-1200x400.png` | 1200x400 | Coming Soon |
+
+### Certified + Responsible AI Badge -- Coming Soon
+
+| Variant | File | Size | Status |
+|---------|------|------|--------|
+| Combined Seal | `firstmover-certified-responsible-seal-1080.png` | 1080x1080 | Coming Soon |
+| Combined Lockup | `firstmover-certified-responsible-lockup-1200x400.png` | 1200x400 | Coming Soon |
+
+The Responsible AI badge variants will feature a green accent to distinguish from the standard gold/navy palette. Combined variants (Certified + Responsible AI) will include both the gold certified ring and the green Responsible AI indicator.
+
+### Enterprise Ready Badge -- Coming Soon
+
+| Variant | File | Size | Status |
+|---------|------|------|--------|
+| Enterprise Ready Seal | `firstmover-enterprise-seal-1080.png` | 1080x1080 | Coming Soon |
+| Enterprise Ready Minimal | `firstmover-enterprise-minimal-512.png` | 512x512 | Coming Soon |
+| Enterprise Ready Dark | `firstmover-enterprise-dark-1080.png` | 1080x1080 | Coming Soon |
+| Enterprise Ready Lockup | `firstmover-enterprise-lockup-1200x400.png` | 1200x400 | Coming Soon |
+
+### Certified + Enterprise Ready Badge -- Coming Soon
+
+| Variant | File | Size | Status |
+|---------|------|------|--------|
+| Combined Seal | `firstmover-certified-enterprise-seal-1080.png` | 1080x1080 | Coming Soon |
+| Combined Lockup | `firstmover-certified-enterprise-lockup-1200x400.png` | 1200x400 | Coming Soon |
+
+### Full Stack Badge (All Attributes) -- Coming Soon
+
+| Variant | File | Size | Status |
+|---------|------|------|--------|
+| Full Stack Seal | `firstmover-full-stack-seal-1080.png` | 1080x1080 | Coming Soon |
+| Full Stack Lockup | `firstmover-full-stack-lockup-1200x400.png` | 1200x400 | Coming Soon |
+
+Enterprise Ready badge variants will feature a blue accent. Full Stack (all attributes) will combine gold, green, and blue accents.
 
 ---
 
@@ -58,6 +103,7 @@ How to display the #FirstMover badge correctly.
 - Link back to the GitHub repo or jitai.co when possible
 - Use the appropriate variant for your background (light bg = standard, dark bg = dark variant)
 - Use the #FirstMover hashtag on social media
+- When displaying multiple attributes, use the combined badge variant (Coming Soon) or display badges side by side
 
 ## Don'ts
 
@@ -65,6 +111,7 @@ How to display the #FirstMover badge correctly.
 - Do not stretch, skew, or distort the badge
 - Do not place the badge on busy backgrounds that reduce readability
 - Do not use the certified badge without completing certification
+- Do not claim the Responsible AI or Enterprise Ready attribute without meeting the criteria
 - Do not remove the attribution requirement (open badge)
 - Do not use the badge to imply endorsement by Just In Time AI for products not covered by your directory entry
 - Do not add effects (drop shadows, glows, 3D transforms) to the badge
@@ -95,6 +142,10 @@ When displaying the open badge, include one of these attribution formats:
 ### Certified Badge
 
 No public attribution required beyond displaying the badge itself. The certification speaks for itself.
+
+### Attribute Badges (Responsible AI, Enterprise Ready)
+
+Same attribution rules as the base badge tier. Open + attributes requires attribution. Certified + attributes does not.
 
 ---
 
